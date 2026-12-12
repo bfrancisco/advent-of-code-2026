@@ -32,7 +32,8 @@ func main() {
 
 	sort.Slice(freq, func(i, j int) bool {
 		if freq[i].y != freq[j].y {
-			return freq[i].y > freq[j].y
+			// return freq[i].y > freq[j].y Part 1
+			return freq[i].y < freq[j].y // Part 2
 		}
 		return freq[i].x < freq[j].x
 	})
