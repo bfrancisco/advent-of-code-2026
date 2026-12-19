@@ -53,6 +53,14 @@ func main() {
 	out := bufio.NewWriter(os.Stdout)
 	defer out.Flush()
 
+	// the idea is just do it.
+	// bruteforce from smallest pattern size to length of input.
+	// maintain a "bucket" that holds the pattern. if the bucket/pattern
+	// is not fullfilled, go to the next pattern size.
+
+	// First idea is to binary search. but search space is not monotonic lol!
+	// I wonder if there's an algo that solves this more efficiently..
+
 	var T int
 	fmt.Fscanln(in, &T)
 
